@@ -12,7 +12,6 @@ This is our agile project , our group is (no. 100)
 
 
 ## Resource list
-![Resource need](https://i.loli.net/2021/09/28/dkjRx72MiKvpFVD.png)
 
 |Deliverables| Resource name | Amount of resources | Cost | 
 |--|--|--|--|
@@ -22,9 +21,11 @@ This is our agile project , our group is (no. 100)
 
 #Meeting reports 
 
+
 #Gantt chart
 
 [Gant chart](https://easyupload.io/6somuf)
+[Gant chart2](https://ufile.io/4r4jg1pc)
 
 
 
