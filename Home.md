@@ -25,7 +25,7 @@ This is our agile project , our group is (no. 100)
 #Gantt chart
 
 [Gant chart](https://easyupload.io/6somuf)
-[Gant chart2](https://ufile.io/4r4jg1pc)
+[Our Gantt Chart](https://github.com/NoorEIT2/e-shopping/blob/main/Agile_L2_Ck4.xlsx)
 
 
 
